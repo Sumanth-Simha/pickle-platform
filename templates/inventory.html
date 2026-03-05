@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Inventory</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+<h2>Inventory Dashboard</h2>
+</header>
+
+<div class="container">
+
+<h1>Current Stock</h1>
+
+<table id="inventory"></table>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/inventory.js') }}"></script>
+
+</body>
+</html>
